@@ -1,0 +1,5 @@
+﻿Configuracion,n_estimators,learning_rate,max_depth,num_leaves,class_weight
+A,200,0.05,7,63,
+B,200,0.05,7,63,balanced
+C,300,0.03,8,127,balanced
+Inicial,100,0.1,5,31,
